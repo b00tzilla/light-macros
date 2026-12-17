@@ -1,0 +1,11 @@
+[tool]
+id = "io.github.b00tzilla.macros"
+label = "Macros"
+versionCode = 1
+versionName = "0.1.0"
+permissions = ["android.permission.INTERNET", "android.permission.CAMERA"]
+capabilities = []
+orientation = "portrait"
+# for the LightOS emulator, use the line below and build with -DlightSdk.allowAltServerPackage=true
+# serverPackage = "com.thelightphone.sdk.emulator"
+serverPackage = "com.lightos"
